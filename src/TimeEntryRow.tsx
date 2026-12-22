@@ -129,7 +129,7 @@ export function TimeEntryRow({
 					disabled={!isDeleteEnabled}
 					className={
 						deleteState === "waiting_for_confirmation"
-							? "inline-flex items-center rounded-full bg-red-600 p-1 text-neutral-200 text-sm shadow-sm hover:bg-red-700 hover:text-white disabled:opacity-50"
+							? "inline-flex items-center rounded-full bg-red-600 p-1 text-sm text-neutral-200 shadow-sm hover:bg-red-700 hover:text-white disabled:opacity-50"
 							: `${ICON_BUTTON_CLASSES} disabled:opacity-50`
 					}
 					aria-label={

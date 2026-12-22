@@ -82,7 +82,7 @@ export function HeaderMenu({
 									onBatchDeleteClick();
 									setIsOpen(false);
 								}}
-								className="flex w-full items-center px-3 py-1.5 text-neutral-600 text-sm hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-neutral-100"
+								className="flex w-full items-center px-3 py-1.5 text-sm text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-neutral-100"
 							>
 								Select dates to delete
 							</button>
